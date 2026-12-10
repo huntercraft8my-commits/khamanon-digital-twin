@@ -1,9 +1,9 @@
 {
-  "last_run": "2026-12-09 14:30:51",
+  "last_run": "2026-12-10 16:36:06",
   "sentinel2_date": "2026-12-07",
   "images_used": 302,
-  "ndvi_mean": 0.2998,
-  "ndbi_mean": 0.0244,
+  "ndvi_mean": 0.3141,
+  "ndbi_mean": 0.0206,
   "alerts": [],
   "status": "SUCCESS"
 }
